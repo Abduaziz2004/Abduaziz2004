@@ -1,79 +1,40 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Abduaziz%20Tojiboyev&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Dasturchi%20|%20O'rganuvchi%20|%20Ochiq%20manba&descAlignY=65&descSize=17" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Python+bilan+tanishib+boryapman;Web+dasturlashni+o'rganmoqdaman;Har+kuni+yangi+narsa+o'rganaman" />
-</p>
+<img src="./assets/hero.svg" width="100%" alt="Abduaziz2004 — dasturchi" />
 
-<p align="center">
-  <a href="https://abduaziz2004.github.io/Abduaziz.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio_saytim-2C5364?style=for-the-badge" /></a>
-  <a href="mailto:abduazizt2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Abduaziz2004"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<img src="./assets/typing.svg" width="80%" alt="Python, Web, C++ va har kuni yangi narsa o'rganaman" />
 
----
+<br/>
 
-## 👨‍💻 Men haqimda
+<a href="https://abduaziz2004.github.io/Abduaziz.github.io/"><img src="https://img.shields.io/badge/Portfolio_saytim-0b1424?style=for-the-badge&logo=googlechrome&logoColor=5EE7F7&labelColor=0b1424" /></a>
+<a href="mailto:abduazizt2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-0b1424?style=for-the-badge&logo=gmail&logoColor=C06CF0&labelColor=0b1424" /></a>
+<a href="https://github.com/Abduaziz2004"><img src="https://img.shields.io/badge/GitHub-0b1424?style=for-the-badge&logo=github&logoColor=8B7CF6&labelColor=0b1424" /></a>
+<img src="https://komarev.com/ghpvc/?username=Abduaziz2004&label=Profil+ko'rishlar&color=8B7CF6&style=for-the-badge" />
 
-Men Farg'ona davlat texnika universiteti talabasiman. Dasturlashni qiziqish bilan o'rganaman va o'z loyihalarimni yarataman.
+<br/><br/>
 
-- 🌱 Hozirda o'z loyiham ustida ishlayapman
-- 📚 Python, JavaScript va Git'ni chuqurroq o'rganyapman
-- 🎓 Farg'ona davlat texnika universiteti
-- 💬 Aloqa: abduazizt2004@gmail.com
+<img src="./assets/about.svg" width="100%" alt="Men haqimda: Farg'ona davlat texnika universiteti talabasi, Python, JavaScript va Git'ni o'rganyapman" />
 
----
+<img src="./assets/stack.svg" width="100%" alt="Texnologiyalar: Python, JavaScript, HTML, CSS, C++, Django, Node.js, Git" />
 
-## 🛠 Texnologiyalar
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,django,nodejs,git,github,vscode&perline=10" />
-</p>
-
----
-
-## 📁 Loyihalarim
+<img src="./assets/title-projects.svg" width="100%" alt="Loyihalar" />
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Shaxsiy sayt</h3>
-      <p>HTML orqali yaratilgan shaxsiy veb-sayt.</p>
-      <a href="https://github.com/Abduaziz2004/Abduaziz.github.io"><img src="https://img.shields.io/badge/Kodni_ko'rish-2C5364?style=flat-square&logo=github" /></a>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 Portfolio</h3>
-      <p>Ishlarimni namoyish qiluvchi portfolio loyiham.</p>
-      <a href="https://github.com/Abduaziz2004/portfolio"><img src="https://img.shields.io/badge/Kodni_ko'rish-2C5364?style=flat-square&logo=github" /></a>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-    </td>
+    <td width="50%"><a href="https://github.com/Abduaziz2004/Abduaziz.github.io"><img src="./assets/project-1.svg" width="100%" alt="Shaxsiy sayt" /></a></td>
+    <td width="50%"><a href="https://github.com/Abduaziz2004/portfolio"><img src="./assets/project-2.svg" width="100%" alt="Portfolio" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🐼 Pandas bilan ishlash</h3>
-      <p>Pandas kutubxonasi bo'yicha o'quv materiallari.</p>
-      <a href="https://github.com/Abduaziz2004/pandas-kutubxonasi-bilan-ishlash"><img src="https://img.shields.io/badge/Kodni_ko'rish-2C5364?style=flat-square&logo=github" /></a>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ C++ Salom</h3>
-      <p>C++ tilidagi birinchi qadamlarim.</p>
-      <a href="https://github.com/Abduaziz2004/cpp-salom"><img src="https://img.shields.io/badge/Kodni_ko'rish-2C5364?style=flat-square&logo=github" /></a>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-    </td>
+    <td width="50%"><a href="https://github.com/Abduaziz2004/pandas-kutubxonasi-bilan-ishlash"><img src="./assets/project-3.svg" width="100%" alt="Pandas bilan ishlash" /></a></td>
+    <td width="50%"><a href="https://github.com/Abduaziz2004/cpp-salom"><img src="./assets/project-4.svg" width="100%" alt="C++ Salom" /></a></td>
   </tr>
 </table>
 
----
+<img src="./assets/title-stats.svg" width="100%" alt="Statistika" />
 
-## 📊 GitHub statistikasi
+<img src="https://streak-stats.demolab.com/?user=Abduaziz2004&background=0B142400&border=8B7CF655&ring=5EE7F7&fire=C06CF0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5EE7F7&sideLabels=9FB3C8&dates=7D8FA3&stroke=FFFFFF22&border_radius=22&locale=uz" width="49%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abduaziz2004&bg_color=0B1424&color=9FB3C8&line=8B7CF6&point=5EE7F7&area=true&area_color=C06CF0&hide_border=true&radius=22&title_color=5EE7F7&custom_title=Faollik%20grafigi" width="100%" />
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Abduaziz2004&theme=radical&hide_border=true" />
-</p>
+<img src="./assets/footer.svg" width="100%" alt="Tashrifingiz uchun rahmat" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" />
-</p>
+</div>
