@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Men haqimda">
-<title>Men haqimda</title>
+<title>Men haqimda: CRM tizimlari quraman</title>
 <style>
   .sans{font-family:'Segoe UI','SF Pro Display',-apple-system,Ubuntu,'Helvetica Neue',Arial,sans-serif} .mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SF Mono','Courier New',monospace}
   .float-a{animation:fa 7s ease-in-out infinite}
@@ -31,10 +31,10 @@
     <rect x="60.5" y="56.5" width="623" height="311" rx="24" fill="none" stroke="url(#edge)" stroke-width="1.2" class=""/><g clip-path="url(#ca)"><rect x="-564" y="56" width="312.0" height="312" fill="url(#sheen)" transform="skewX(-20)">
       <animate attributeName="x" values="-564;1058.4" dur="6s" repeatCount="indefinite"/></rect></g>
 <text x="92" y="104" class="sans" font-size="13" letter-spacing="3" fill="#5EE7F7">01 — MEN HAQIMDA</text>
-<text x="92" y="136" class="sans" font-size="26" font-weight="700" fill="url(#grad)">Qiziqish bilan kod yozaman</text><g class="rise" style="animation-delay:0.30s"><rect x="92" y="156" width="560" height="40" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="92" y="136" class="sans" font-size="26" font-weight="700" fill="url(#grad)">Biznes uchun tizimlar quraman</text><g class="rise" style="animation-delay:0.30s"><rect x="92" y="156" width="560" height="40" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
 <text x="112" y="182" font-size="17">🎓</text><text x="144" y="182" class="sans" font-size="16" fill="#dce9f5">Farg'ona davlat texnika universiteti talabasi</text></g><g class="rise" style="animation-delay:0.48s"><rect x="92" y="208" width="560" height="40" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
-<text x="112" y="234" font-size="17">🌱</text><text x="144" y="234" class="sans" font-size="16" fill="#dce9f5">Hozir o'z loyiham ustida ishlayapman</text></g><g class="rise" style="animation-delay:0.66s"><rect x="92" y="260" width="560" height="40" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
-<text x="112" y="286" font-size="17">📚</text><text x="144" y="286" class="sans" font-size="16" fill="#dce9f5">Python, JavaScript va Git'ni chuqur o'rganyapman</text></g><g class="rise" style="animation-delay:0.84s"><rect x="92" y="312" width="560" height="40" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="112" y="234" font-size="17">🚀</text><text x="144" y="234" class="sans" font-size="16" fill="#dce9f5">10 ta CRM loyiha: API, dashboard, bot, AI, mikroservis</text></g><g class="rise" style="animation-delay:0.66s"><rect x="92" y="260" width="560" height="40" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="112" y="286" font-size="17">✅</text><text x="144" y="286" class="sans" font-size="16" fill="#dce9f5">Har bir loyiha testlar, CI va Docker bilan</text></g><g class="rise" style="animation-delay:0.84s"><rect x="92" y="312" width="560" height="40" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
 <text x="112" y="338" font-size="17">💬</text><text x="144" y="338" class="sans" font-size="16" fill="#dce9f5">abduazizt2004@gmail.com</text></g></g>
 <!-- tilted spatial terminal: back layer + front layer -->
 <g class="float-c" opacity=".55"><g transform="translate(760,82) skewY(-4)"><g class="" filter="url(#shadow)"><rect x="0" y="0" width="380" height="270" rx="20" fill="#0b1424" fill-opacity=".55"/>
