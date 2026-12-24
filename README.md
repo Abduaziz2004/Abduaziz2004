@@ -7,7 +7,7 @@
 <br/>
 
 <a href="mailto:abduazizt2004@gmail.com"><img src="https://img.shields.io/badge/Buyurtma_berish-0b1424?style=for-the-badge&logo=gmail&logoColor=C06CF0&labelColor=0b1424" /></a>
-<a href="https://abduaziz2004.github.io/Abduaziz.github.io/"><img src="https://img.shields.io/badge/Portfolio_saytim-0b1424?style=for-the-badge&logo=googlechrome&logoColor=5EE7F7&labelColor=0b1424" /></a>
+<a href="https://abduaziz2004.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio_saytim-0b1424?style=for-the-badge&logo=googlechrome&logoColor=5EE7F7&labelColor=0b1424" /></a>
 <a href="https://abduaziz2004.github.io/crm-vue-invoices/"><img src="https://img.shields.io/badge/Jonli_demo-0b1424?style=for-the-badge&logo=vercel&logoColor=8B7CF6&labelColor=0b1424" /></a>
 <img src="https://komarev.com/ghpvc/?username=Abduaziz2004&label=Profil+ko'rishlar&color=8B7CF6&style=for-the-badge" />
 
@@ -78,6 +78,18 @@
 
 </div>
 
+### 🧩 Kichik loyihalar
+
+| Loyiha | Nima qiladi |
+|---|---|
+| [Valyuta kalkulyatori](https://github.com/Abduaziz2004/valyuta-kalkulyator) | So'm va 10 ta valyuta, joriy kurs bilan |
+| [Ob-havo](https://github.com/Abduaziz2004/ob-havo) | Hozirgi ob-havo va 7 kunlik prognoz |
+| [Kunlik rejalar](https://github.com/Abduaziz2004/kunlik-rejalar) | Brauzerda saqlanadigan vazifalar ro'yxati |
+| [Parol generatori](https://github.com/Abduaziz2004/parol-generator) | Kuchli parollar, Web Crypto asosida |
+| [O'zbekiston bo'ylab sayohat](https://github.com/Abduaziz2004/ozbekiston-sayohat) | Qo'llanma va marshrut tuzuvchi |
+| [Kodla Akademiya](https://github.com/Abduaziz2004/kodla-akademiya), [Navro'z choyxonasi](https://github.com/Abduaziz2004/navroz-choyxona) | Landing sayt namunalari |
+| [Pandas darslari](https://github.com/Abduaziz2004/pandas-kutubxonasi-bilan-ishlash) | O'zbek tilida to'rtta amaliy dars |
+
 ### 💼 Sizga qanday tizim kerak?
 
 | Vazifa | Nima qila olaman | Namuna |
@@ -87,11 +99,11 @@
 | 🤖 **Telegram** | Ariza yig'uvchi bot, menejerlarga xabar, eslatmalar | [CRM bot](https://github.com/Abduaziz2004/crm-telegram-bot) |
 | ✉️ **Avtomatlashtirish** | Email/SMS zanjirlari, webhook, sayt formalarini ulash | [Email automation](https://github.com/Abduaziz2004/crm-email-automation) |
 | 🧠 **AI** | Lidlarni baholash: qaysi mijoz bilan avval ishlash kerak | [Lead scoring](https://github.com/Abduaziz2004/crm-ai-lead-scoring) |
-| 🔌 **Backend va integratsiya** | REST API, rollar, Click/Payme, 1C, Docker'da deploy | [Django API](https://github.com/Abduaziz2004/crm-django-rest), [Mikroservislar](https://github.com/Abduaziz2004/crm-microservices-docker) |
+| 🔌 **Backend va integratsiya** | REST API, rollar, Docker'da deploy; buyurtma bo'yicha Click/Payme va 1C ulash | [Django API](https://github.com/Abduaziz2004/crm-django-rest), [Mikroservislar](https://github.com/Abduaziz2004/crm-microservices-docker) |
 
 Har bir loyihada avtomatik testlar va CI bor, README'da arxitektura va ishga tushirish yo'riqnomasi yozilgan. Kod o'zbek tilida izohlangan.
 
-📩 **Buyurtma va savollar:** [abduazizt2004@gmail.com](mailto:abduazizt2004@gmail.com)
+📩 **Buyurtma va savollar:** Telegram [@ADD_885](https://t.me/ADD_885) yoki [abduazizt2004@gmail.com](mailto:abduazizt2004@gmail.com)
 
 <div align="center">
 
