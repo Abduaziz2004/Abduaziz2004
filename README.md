@@ -82,12 +82,12 @@
 
 | Loyiha | Nima qiladi |
 |---|---|
-| [Valyuta kalkulyatori](https://github.com/Abduaziz2004/valyuta-kalkulyator) | So'm va 10 ta valyuta, joriy kurs bilan |
-| [Ob-havo](https://github.com/Abduaziz2004/ob-havo) | Hozirgi ob-havo va 7 kunlik prognoz |
-| [Kunlik rejalar](https://github.com/Abduaziz2004/kunlik-rejalar) | Brauzerda saqlanadigan vazifalar ro'yxati |
-| [Parol generatori](https://github.com/Abduaziz2004/parol-generator) | Kuchli parollar, Web Crypto asosida |
-| [O'zbekiston bo'ylab sayohat](https://github.com/Abduaziz2004/ozbekiston-sayohat) | Qo'llanma va marshrut tuzuvchi |
-| [Kodla Akademiya](https://github.com/Abduaziz2004/kodla-akademiya), [Navro'z choyxonasi](https://github.com/Abduaziz2004/navroz-choyxona) | Landing sayt namunalari |
+| [Valyuta kalkulyatori](https://github.com/Abduaziz2004/valyuta-kalkulyator) ([demo](https://abduaziz2004.github.io/valyuta-kalkulyator/)) | So'm va 10 ta valyuta, joriy kurs bilan |
+| [Ob-havo](https://github.com/Abduaziz2004/ob-havo) ([demo](https://abduaziz2004.github.io/ob-havo/)) | Hozirgi ob-havo va 7 kunlik prognoz |
+| [Kunlik rejalar](https://github.com/Abduaziz2004/kunlik-rejalar) ([demo](https://abduaziz2004.github.io/kunlik-rejalar/)) | Brauzerda saqlanadigan vazifalar ro'yxati |
+| [Parol generatori](https://github.com/Abduaziz2004/parol-generator) ([demo](https://abduaziz2004.github.io/parol-generator/)) | Kuchli parollar, Web Crypto asosida |
+| [O'zbekiston bo'ylab sayohat](https://github.com/Abduaziz2004/ozbekiston-sayohat) ([demo](https://abduaziz2004.github.io/ozbekiston-sayohat/)) | Qo'llanma va marshrut tuzuvchi |
+| [Kodla Akademiya](https://github.com/Abduaziz2004/kodla-akademiya) ([demo](https://abduaziz2004.github.io/kodla-akademiya/)), [Navro'z choyxonasi](https://github.com/Abduaziz2004/navroz-choyxona) ([demo](https://abduaziz2004.github.io/navroz-choyxona/)) | Landing sayt namunalari |
 | [Pandas darslari](https://github.com/Abduaziz2004/pandas-kutubxonasi-bilan-ishlash) | O'zbek tilida to'rtta amaliy dars |
 
 ### 💼 Sizga qanday tizim kerak?
