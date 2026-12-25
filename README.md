@@ -26,7 +26,7 @@
       <sub><a href="https://abduaziz2004.github.io/crm-vue-invoices/"><b>▶ Jonli demo</b></a> · <a href="https://github.com/Abduaziz2004/crm-vue-invoices">Kod</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Abduaziz2004/crm-nextjs-fullstack"><img src="./assets/crm-07.svg" width="100%" alt="Full-stack CRM — Next.js 15, Prisma, rollar" /></a>
+      <a href="https://github.com/Abduaziz2004/crm-nextjs-fullstack"><img src="./assets/crm-07.svg" width="100%" alt="Full-stack CRM — Next.js 16, Prisma, rollar" /></a>
       <sub><a href="https://github.com/Abduaziz2004/crm-nextjs-fullstack">Kod</a> · Docker · 35 unit + 8 e2e test</sub>
     </td>
   </tr>
