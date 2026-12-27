@@ -103,7 +103,7 @@
 
 Har bir loyihada avtomatik testlar va CI bor, README'da arxitektura va ishga tushirish yo'riqnomasi yozilgan. Kod o'zbek tilida izohlangan.
 
-📩 **Buyurtma va savollar:** Telegram [@ADD_885](https://t.me/ADD_885) yoki [abduazizt2004@gmail.com](mailto:abduazizt2004@gmail.com)
+📩 **Buyurtma va savollar:** Telegram [@AD_885](https://t.me/AD_885) yoki [abduazizt2004@gmail.com](mailto:abduazizt2004@gmail.com)
 
 <div align="center">
 
